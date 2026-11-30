@@ -1037,3 +1037,13 @@ main {
   .track audio { height: 32px; }
   .track-dl { width: 32px; height: 32px; }
 }
+
+/* ===== 专辑：正在播放的曲目高亮 ===== */
+.track.is-playing .track-no,
+.track.is-playing .track-title {
+  color: var(--accent);
+}
+
+.track.is-playing .track-no {
+  font-weight: 700;
+}

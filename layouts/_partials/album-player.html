@@ -20,4 +20,45 @@
       {{- end }}
     </ol>
   </div>
+
+  <script>
+  (function () {
+    document.querySelectorAll('.tracklist').forEach(function (list) {
+      var audios = Array.from(list.querySelectorAll('audio'));
+
+      // 同一时间只允许一个在播
+      audios.forEach(function (audio) {
+        audio.addEventListener('play', function () {
+          audios.forEach(function (other) {
+            if (other !== audio && !other.paused) other.pause();
+          });
+          list.querySelectorAll('.track').forEach(function (li) {
+            li.classList.remove('is-playing');
+          });
+          var row = audio.closest('.track');
+          if (row) row.classList.add('is-playing');
+        });
+
+        audio.addEventListener('pause', function () {
+          var row = audio.closest('.track');
+          if (row) row.classList.remove('is-playing');
+        });
+      });
+
+      // 播完自动接下一首
+      audios.forEach(function (audio, index) {
+        audio.addEventListener('ended', function () {
+          var next = audios[index + 1];
+          if (!next) return;
+          var p = next.play();
+          if (p && p.catch) p.catch(function () {});
+          var row = next.closest('.track');
+          if (row && row.scrollIntoView) {
+            row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+      });
+    });
+  })();
+  </script>
 {{- end }}
