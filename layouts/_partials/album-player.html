@@ -1,0 +1,23 @@
+{{- $tracks := .Params.tracks -}}
+{{- if $tracks }}
+  <div class="album">
+    <ol class="tracklist">
+      {{- range $i, $t := $tracks }}
+        {{- $src := partial "media-url.html" (strings.TrimPrefix "/" $t.src) }}
+        <li class="track" id="track-{{ add $i 1 }}">
+          <span class="track-no">{{ add $i 1 }}</span>
+          <div class="track-main">
+            <div class="track-head">
+              <span class="track-title">{{ $t.title }}</span>
+              {{- with $t.duration }}<span class="track-dur">{{ . }}</span>{{ end }}
+            </div>
+            <audio controls preload="none" src="{{ $src }}"></audio>
+          </div>
+          {{- if not (hasPrefix $t.src "http") }}
+            <a class="track-dl" href="{{ "dl/" | relURL }}{{ strings.TrimPrefix "/" $t.src }}" download="{{ path.Base $t.src }}" aria-label="下載 {{ $t.title }}">⬇</a>
+          {{- end }}
+        </li>
+      {{- end }}
+    </ol>
+  </div>
+{{- end }}

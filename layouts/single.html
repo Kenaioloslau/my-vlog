@@ -33,7 +33,9 @@
 
   <div class="post-body">
     <div class="wrap">
-      {{- if eq .Section "music" }}
+      {{- if .Params.tracks }}
+        {{ partial "album-player.html" . }}
+      {{- else if eq .Section "music" }}
         {{ partial "audio-player.html" . }}
       {{- else }}
         {{ partial "video-player.html" . }}
