@@ -6,49 +6,49 @@ cover: /covers/twelve-2026.jpg
 duration: ''
 genre: 專輯
 tracks:
-  - title: 01 序曲：大鐘
+  - title: 序曲：大鐘
     src: music/twelve/01-1-Morning-Light.mp3
     duration: "03:14"
-  - title: 02 上鏈禮
+  - title: 上鏈禮
     src: music/twelve/01-2-Morning-Light.mp3
     duration: "02:44"
-  - title: 03 我聽見你們的拍子
+  - title: 我聽見你們的拍子
     src: music/twelve/02-1-Daybreak.mp3
     duration: "03:27"
-  - title: 04 齒輪也會累
+  - title: 齒輪也會累
     src: music/twelve/02-2-Daybreak.mp3
     duration: "03:21"
-  - title: 05 你數三下，我跟
+  - title: 你數三下，我跟
     src: music/twelve/03-1-Rosy-Dawn.mp3
     duration: "02:56"
-  - title: 06 我曾經走音
+  - title: 我曾經走音
     src: music/twelve/03-2-Rosy-Dawn.mp3
     duration: "02:42"
-  - title: 07 停了一秒
+  - title: 停了一秒
     src: music/twelve/04-1-Blazing-Sun.mp3
     duration: "03:07"
-  - title: 08 慢區
+  - title: 慢區
     src: music/twelve/04-2-Blazing-Sun.mp3
     duration: "02:27"
-  - title: 09 我把發條還給你
+  - title: 我把發條還給你
     src: music/twelve/05-1-Clear-Sky.mp3
     duration: "02:12"
-  - title: 10 我不想那麼快長大
+  - title: 我不想那麼快長大
     src: music/twelve/05-2-Clear-Sky.mp3
     duration: "02:17"
-  - title: 11 你要快，還是要對
+  - title: 你要快，還是要對
     src: music/twelve/06-1-Searing-Heat.mp3
     duration: "03:48"
-  - title: 12 上鏈
+  - title: 上鏈
     src: music/twelve/06-2-Searing-Heat.mp3
     duration: "03:37"
-  - title: 13 未上發條的人
+  - title: 未上發條的人
     src: music/twelve/07-1-Evening.mp3
     duration: "03:34"
-  - title: 14 慢一點，也算前進
+  - title: 慢一點，也算前進
     src: music/twelve/07-2-Evening.mp3
     duration: "03:07"
-  - title: 15 尾聲：兩種拍子
+  - title: 尾聲：兩種拍子
     src: music/twelve/08-1-Evening-Breeze.mp3
     duration: "03:38"
 ---
