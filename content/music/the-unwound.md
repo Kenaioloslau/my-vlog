@@ -2,7 +2,7 @@
 title: 未上發條的人
 description: 慢下來，你也有自己的節奏
 date: 2026-12-14
-cover: /covers/twelve-2026.jpg
+cover: /covers/the-unwound.jpg
 duration: ''
 genre: 專輯
 tracks:
