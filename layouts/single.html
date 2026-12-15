@@ -43,7 +43,14 @@
         {{ partial "video-player.html" . }}
       {{- end }}
 
-      <div class="prose">
+      {{- if or .Params.repo .Params.download }}
+        <div class="project-links">
+          {{- with .Params.repo }}<a href="{{ . }}" target="_blank" rel="noopener">原始碼 ↗</a>{{ end }}
+          {{- with .Params.download }}<a href="{{ . }}" target="_blank" rel="noopener">下載 ↓</a>{{ end }}
+        </div>
+      {{- end }}
+
+      <div class="prose{{ if eq .Section "reading" }} prose--reading{{ end }}">
         {{ .Content }}
       </div>
 
@@ -64,8 +71,8 @@
         </nav>
       {{- end }}
 
-      <!-- 只在文章页显示留言板 -->
-      {{- if eq .Section "videos" }}
+      <!-- 在日誌、音樂、閱讀、程序頁都顯示留言板 -->
+      {{- if in (slice "videos" "music" "reading" "projects") .Section }}
         {{ partial "comments.html" . }}
       {{- end }}
     </div>
