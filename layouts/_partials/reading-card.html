@@ -1,0 +1,11 @@
+{{- $kind := .Params.kind | default "散文" -}}
+<a class="card card--reading" href="{{ .RelPermalink }}">
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="kind-badge">{{ $kind }}</span>
+      <span>{{ .Date.Format "2006-01-02" }}</span>
+    </div>
+    <h3>{{ .Title }}</h3>
+    {{- with .Params.description }}<p>{{ . }}</p>{{ end }}
+  </div>
+</a>

@@ -1047,3 +1047,50 @@ main {
 .track.is-playing .track-no {
   font-weight: 700;
 }
+
+/* ===== 閱讀：卡片与正文 ===== */
+.card--reading .card-body { padding-top: 20px; }
+.card--reading h3 { font-size: 19px; }
+
+.kind-badge {
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+/* 閱讀页正文：行距、字号更适合长时间阅读 */
+.prose--reading {
+  font-size: 17px;
+  line-height: 1.95;
+  letter-spacing: 0.01em;
+}
+.prose--reading p { margin-bottom: 1.35em; }
+
+/* ===== 程序：卡片、链接、状态 ===== */
+.card--project .empty { font-size: 34px; }
+.status { font-size: 12px; color: var(--text-soft); }
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 26px;
+}
+
+.project-links a {
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.project-links a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}

@@ -2,10 +2,10 @@
 <div class="wrap">
   <div class="page-head">
     <h1>{{ .Title }}</h1>
-    <div class="page-meta"><span>共 {{ len (where site.RegularPages "Section" "in" (slice "videos" "music")) }} 篇</span></div>
+    <div class="page-meta"><span>共 {{ len (where site.RegularPages "Section" "in" (slice "videos" "music" "reading" "projects")) }} 篇</span></div>
   </div>
 
-  {{- $all := where site.RegularPages "Section" "in" (slice "videos" "music") }}
+  {{- $all := where site.RegularPages "Section" "in" (slice "videos" "music" "reading" "projects") }}
   {{- range $all.GroupByDate "2006" }}
     <div class="section-head">
       <h2>{{ .Key }}</h2>
@@ -16,7 +16,7 @@
         <li>
           <time>{{ .Date.Format "01-02" }}</time>
           <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <span class="archive-kind">{{ if eq .Section "music" }}音樂{{ else }}視頻{{ end }}</span>
+          <span class="archive-kind">{{ if eq .Section "music" }}音樂{{ else if eq .Section "reading" }}閱讀{{ else if eq .Section "projects" }}程序{{ else }}視頻{{ end }}</span>
         </li>
       {{- end }}
     </ul>

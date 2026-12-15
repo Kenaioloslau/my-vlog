@@ -1,12 +1,14 @@
 {{ define "main" }}
 {{- $pages := .Pages.ByDate.Reverse -}}
+{{- $unit := "期" -}}
+{{- if eq .Section "music" }}{{ $unit = "首" }}{{ else if eq .Section "reading" }}{{ $unit = "篇" }}{{ else if eq .Section "projects" }}{{ $unit = "個" }}{{ end -}}
 {{- $hero := .Params.hero }}
 <section class="section-hero{{ if $hero }} has-bg{{ end }}"
   {{- with $hero }} style="background-image: linear-gradient(180deg, rgba(0,0,0,.20) 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.88) 100%), url('{{ partial "media-url.html" . }}');"{{ end }}>
   <div class="wrap">
     <h1>{{ .Title }}</h1>
     <div class="page-meta">
-      <span>共 {{ len $pages }} {{ if eq .Section "music" }}首{{ else }}期{{ end }}</span>
+      <span>共 {{ len $pages }} {{ $unit }}</span>
       {{- with .Params.description }}<span>{{ . }}</span>{{ end }}
     </div>
   </div>
@@ -17,12 +19,16 @@
     {{- range $year := ($pages.GroupByDate "2006") }}
       <div class="section-head">
         <h2>{{ $year.Key }}</h2>
-        <span style="font-size:13px;color:var(--text-soft)">{{ len $year.Pages }} {{ if eq $.Section "music" }}首{{ else }}期{{ end }}</span>
+        <span style="font-size:13px;color:var(--text-soft)">{{ len $year.Pages }} {{ $unit }}</span>
       </div>
       <div class="grid">
         {{- range $year.Pages }}
           {{- if eq .Section "music" }}
             {{ partial "music-card.html" . }}
+          {{- else if eq .Section "reading" }}
+            {{ partial "reading-card.html" . }}
+          {{- else if eq .Section "projects" }}
+            {{ partial "project-card.html" . }}
           {{- else }}
             {{ partial "video-card.html" . }}
           {{- end }}

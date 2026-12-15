@@ -65,6 +65,16 @@ disableKinds = ["taxonomy"]
   weight = 25
 
 [[menu.main]]
+  name = "閱讀"
+  pageRef = "/reading"
+  weight = 22
+
+[[menu.main]]
+  name = "程序"
+  pageRef = "/projects"
+  weight = 24
+
+[[menu.main]]
   name = "事件視界"
   pageRef = "/private"
   weight = 28
