@@ -1,12 +1,12 @@
 ---
-title: LeafRead
+title: 芸窗
 description: 電子書閱讀程序
-date: 2026-12-16
+date: 2026-12-17
 platform: macOS
 status: 內測
-cover: /covers/leafread.jpg
+cover: /covers/ruewindow.jpg
 repo: 
-download: https://canaiolos.com/dl/apps/leafread/1.0.0/LeafRead-1.0.0-macOS-universal.dmg
+download: https://canaiolos.com/dl/apps/ruewindow/1.0.0/RueWindow-1.0.0-macOS-universal.dmg
 tags: ["工具"]
 ---
 
@@ -22,8 +22,9 @@ tags: ["工具"]
 
 ## 截圖
 
-![主画面](https://media.canaiolos.com/apps/leafread/leafread-shot1.jpg)
+![選擇章節](https://media.canaiolos.com/apps/ruewindow/1.0.0/ruewindow-shot.jpg)
 
-![設置頁面](https://media.canaiolos.com/apps/leafread/leafread-shot2.jpg)
 
-> 最低系統要求：macOS 13.0以上，大小12MB。
+![設置頁面](https://media.canaiolos.com/apps/ruewindow/1.0.0/ruewindow-shot2.jpg)
+
+> 最低系統要求：macOS 13.0以上，大小13MB。
