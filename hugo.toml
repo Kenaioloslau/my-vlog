@@ -7,7 +7,7 @@
 baseURL = "https://canaiolos.com/"
 locale = "zh-Hant"
 defaultContentLanguage = "zh"
-title = "風與海的傳說"
+title = "泝涬·風與海的傳說"
 
 # 我们自己写了 static/robots.txt，所以不让 Hugo 自动生成
 enableRobotsTXT = false
