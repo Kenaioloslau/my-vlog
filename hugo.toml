@@ -70,7 +70,7 @@ disableKinds = ["taxonomy"]
   weight = 22
 
 [[menu.main]]
-  name = "程序"
+  name = "程式"
   pageRef = "/projects"
   weight = 24
 
