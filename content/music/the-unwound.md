@@ -8,36 +8,36 @@ genre: 專輯
 tracks:
   - title: 序曲：大鐘
     src: music/unwound/01-the-great-clock.mp3
-    duration: "03:14"
+    duration: "02:28"
   - title: 上鏈禮
     src: music/unwound/02-the-chain-on-rite.mp3
-    duration: "02:44"
+    duration: "02:11"
   - title: 我聽見你們的拍子
     src: music/unwound/03-i-hear-your-beat.mp3
-    duration: "03:27"
+    duration: "03:22"
   - title: 齒輪也會累
     src: music/unwound/04-even-gears-get-tired.mp3
-    duration: "03:21"
+    duration: "04:07"
   - title: 你數三下，我跟
     src: music/unwound/05-Count-to-three-i-will-follow.mp3
-    duration: "02:56"
+    duration: "02:14"
   - title: 我曾經走音
     src: music/unwound/06-i-once-went-off-key.mp3
-    duration: "02:42"
+    duration: "03:32"
   - title: 停了一秒
     src: music/unwound/07-paused-for-a-second.mp3
-    duration: "03:07"
+    duration: "03:26"
   - title: 慢區
     src: music/unwound/08-slow-zone.mp3
-    duration: "02:27"
+    duration: "03:12"
   - title: 我把發條還給你
     src: music/unwound/09-i-return-the-mainspring-to-you.mp3
-    duration: "02:12"
+    duration: "03:37"
   - title: 我不想那麼快長大
     src: music/unwound/10-i-do-not-want-to-grow-up-so-fast.mp3
-    duration: "02:17"
+    duration: "02:31"
   - title: 你要快，還是要對
-    src: music/unwound/11-do-you-want-it-fast-or-right
+    src: music/unwound/11-do-you-want-it-fast-or-right.mp3
     duration: "03:48"
   - title: 上鏈
     src: music/unwound/12-winding.mp3
