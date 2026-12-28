@@ -3,7 +3,7 @@ title: 破風夜行
 description: 冬天的雨也不冷
 date: "2026-12-23"
 cover: /covers/20261223.jpg
-duration: '00:43'
+duration: '00:42'
 location: 
 tags: ["騎行"]
 video:

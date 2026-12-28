@@ -7,49 +7,49 @@ duration: ''
 genre: 專輯
 tracks:
   - title: 序曲：大鐘
-    src: music/twelve/01-1-Morning-Light.mp3
+    src: music/unwound/01-the-great-clock.mp3
     duration: "03:14"
   - title: 上鏈禮
-    src: music/twelve/01-2-Morning-Light.mp3
+    src: music/unwound/02-the-chain-on-rite.mp3
     duration: "02:44"
   - title: 我聽見你們的拍子
-    src: music/twelve/02-1-Daybreak.mp3
+    src: music/unwound/03-i-hear-your-beat.mp3
     duration: "03:27"
   - title: 齒輪也會累
-    src: music/twelve/02-2-Daybreak.mp3
+    src: music/unwound/04-even-gears-get-tired.mp3
     duration: "03:21"
   - title: 你數三下，我跟
-    src: music/twelve/03-1-Rosy-Dawn.mp3
+    src: music/unwound/05-Count-to-three-i-will-follow.mp3
     duration: "02:56"
   - title: 我曾經走音
-    src: music/twelve/03-2-Rosy-Dawn.mp3
+    src: music/unwound/06-i-once-went-off-key.mp3
     duration: "02:42"
   - title: 停了一秒
-    src: music/twelve/04-1-Blazing-Sun.mp3
+    src: music/unwound/07-paused-for-a-second.mp3
     duration: "03:07"
   - title: 慢區
-    src: music/twelve/04-2-Blazing-Sun.mp3
+    src: music/unwound/08-slow-zone.mp3
     duration: "02:27"
   - title: 我把發條還給你
-    src: music/twelve/05-1-Clear-Sky.mp3
+    src: music/unwound/09-i-return-the-mainspring-to-you.mp3
     duration: "02:12"
   - title: 我不想那麼快長大
-    src: music/twelve/05-2-Clear-Sky.mp3
+    src: music/unwound/10-i-do-not-want-to-grow-up-so-fast.mp3
     duration: "02:17"
   - title: 你要快，還是要對
-    src: music/twelve/06-1-Searing-Heat.mp3
+    src: music/unwound/11-do-you-want-it-fast-or-right
     duration: "03:48"
   - title: 上鏈
-    src: music/twelve/06-2-Searing-Heat.mp3
+    src: music/unwound/12-winding.mp3
     duration: "03:37"
   - title: 未上發條的人
-    src: music/twelve/07-1-Evening.mp3
+    src: music/unwound/13-the-unwound.mp3
     duration: "03:34"
   - title: 慢一點，也算前進
-    src: music/twelve/07-2-Evening.mp3
+    src: music/unwound/14-slow-is-still-moving-forward.mp3
     duration: "03:07"
   - title: 尾聲：兩種拍子
-    src: music/twelve/08-1-Evening-Breeze.mp3
+    src: music/unwound/15-two-beats.mp3
     duration: "03:38"
 ---
 
