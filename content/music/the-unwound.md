@@ -38,7 +38,7 @@ tracks:
     duration: "02:31"
   - title: 你要快，還是要對
     src: music/unwound/11-do-you-want-it-fast-or-right.mp3
-    duration: "03:48"
+    duration: "03:16"
   - title: 上鏈
     src: music/unwound/12-winding.mp3
     duration: "02:56"
