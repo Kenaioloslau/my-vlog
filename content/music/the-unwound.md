@@ -41,16 +41,16 @@ tracks:
     duration: "03:48"
   - title: 上鏈
     src: music/unwound/12-winding.mp3
-    duration: "03:37"
+    duration: "02:56"
   - title: 未上發條的人
     src: music/unwound/13-the-unwound.mp3
-    duration: "03:34"
+    duration: "03:47"
   - title: 慢一點，也算前進
     src: music/unwound/14-slow-is-still-moving-forward.mp3
-    duration: "03:07"
+    duration: "02:54"
   - title: 尾聲：兩種拍子
     src: music/unwound/15-two-beats.mp3
-    duration: "03:38"
+    duration: "02:43"
 ---
 
 《未上發條的人》是一齣以「節奏」為世界觀核心的架空音樂劇。城市由一座大鐘統一時序，每個孩子十二歲時領取屬於自己的發條，發條決定他一生的拍子；跟不上的人被稱為「走音者」，送往城外的慢區。
