@@ -1,5 +1,5 @@
 ---
-title: 2026 年回顧
+title: 2026年回顧
 description: 這一年發了 9 期日誌、2 首曲子
 date: 2026-11-28
 cover: /covers/2026-recap.jpg
@@ -17,7 +17,7 @@ cover: /covers/2026-recap.jpg
 
 ## 最喜歡的一張畫面
 
-![ ](/covers/……)
+{{< figure src="https://media.canaiolos.com/images/recap-2026/20261024s.jpg" link="https://media.canaiolos.com/images/recap-2026/20261024.jpg" caption="燈塔下的背影" alt="2026年回顧" >}}
 
 ## 明年想做的
 
