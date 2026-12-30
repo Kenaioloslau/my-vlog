@@ -1,6 +1,6 @@
 ---
 title: 2026年回顧
-description: 這一年發了 9 期日誌、2 首曲子
+description: 這一年都經歷了什麼
 date: 2026-12-30
 cover: /covers/2026-recap.jpg
 ---
