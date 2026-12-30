@@ -19,7 +19,7 @@ cover: /covers/2026-recap.jpg
 
 ## 最喜歡的一張畫面
 
-{{< figure src="https://media.canaiolos.com/images/recap-2026/20261024s.jpg" link="https://media.canaiolos.com/images/recap-2026/20261024.jpg" caption="燈塔下的背影" alt="2026年回顧" >}}
+{{< figure src="https://media.canaiolos.com/images/recap-2026/20261024s.jpg" link="https://media.canaiolos.com/images/recap-2026/20261024.jpg" caption="燈塔下的背影——銀灘燈塔下，面對大海和初升的太陽，騎行服包裹下，顯出清晰的肌肉輪廓。本來只是DIY的隨手一拍，卻拍出了別樣的力量感和神秘感" alt="2026年回顧" >}}
 
 ## 明年想做的
 
