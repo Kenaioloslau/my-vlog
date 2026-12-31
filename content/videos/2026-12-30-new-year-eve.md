@@ -3,7 +3,7 @@ title: 跨年騎行「偽」
 description: 提前開始跨年
 date: "2026-12-30"
 cover: /covers/20261230.jpg
-duration: '02:32'
+duration: '02:31'
 location: 
 tags: ["騎行"]
 video:
