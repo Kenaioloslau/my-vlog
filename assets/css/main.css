@@ -1094,3 +1094,14 @@ main {
   border-color: var(--accent);
   color: #fff;
 }
+
+/* ===== 正文中的视频 ===== */
+.prose-video .player {
+  margin-bottom: 10px;
+}
+
+.prose-video figcaption {
+  font-size: 13px;
+  color: var(--text-soft);
+  text-align: center;
+}

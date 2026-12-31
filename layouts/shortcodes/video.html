@@ -1,0 +1,21 @@
+{{- $src := .Get "src" -}}
+{{- $poster := .Get "poster" -}}
+{{- $caption := .Get "caption" -}}
+{{- $bvid := .Get "bvid" -}}
+{{- $yt := .Get "youtube" -}}
+<figure class="prose-video">
+  <div class="player">
+    {{- if $bvid }}
+      <iframe src="https://player.bilibili.com/player.html?bvid={{ $bvid }}&page=1&high_quality=1&danmaku=0&autoplay=0" title="{{ .Page.Title }}" loading="lazy" allowfullscreen referrerpolicy="no-referrer"></iframe>
+    {{- else if $yt }}
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ $yt }}" title="{{ .Page.Title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    {{- else if $src }}
+      {{- $url := partial "media-url.html" $src -}}
+      <video controls playsinline preload="metadata"{{ with $poster }} poster="{{ partial "media-url.html" . }}"{{ end }}>
+        <source src="{{ $url }}" type="video/mp4">
+        你的瀏覽器不支援影片播放，可以<a href="{{ $url }}">點這裡直接播放</a>。
+      </video>
+    {{- end }}
+  </div>
+  {{- with $caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

@@ -3,15 +3,24 @@ title: 2026年回顧
 description: 這一年都經歷了什麼
 date: 2026-12-30
 cover: /covers/2026-recap.jpg
+video:
+  type: r2
+  src: https://media.canaiolos.com/images/recap-2026/2027-newyear.mp4
 ---
 
 2026年即將過去。這一年，世界不平靜，不過本人的生活倒沒多少波瀾。換了新環境，發生了一些事，認識了一些人，學了一些東西，還建立了這個個人網站，也算圓了多年前的一個夢想。
+
 
 ## 數字
 
 - 14期日誌、9個音樂（7首原創歌曲、2個專輯）、4篇文章（2首原創詩歌、2篇古文）、3個程式
 - 最長的一期：〈 〉
-- 去過：就在本地周邊兜兜轉轉，最遠去到南寧⋯⋯
+- 運動：開始有規律地騎行運動，全年完成196次有效騎行，運動時長近136 h，騎行里程7478 km。
+
+![運動記錄1](https://media.canaiolos.com/images/recap-2026/recap-2026-2.jpg)
+
+![運動記錄2](https://media.canaiolos.com/images/recap-2026/recap-2026-3.jpg)
+
 
 ## 最難忘的一期
 
