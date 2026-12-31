@@ -1,7 +1,7 @@
 ---
 title: 2026年回顧
 description: 這一年都經歷了什麼
-date: 2026-12-30
+date: 2026-12-31
 cover: /covers/2026-recap.jpg
 video:
   type: r2
